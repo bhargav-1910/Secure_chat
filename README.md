@@ -40,14 +40,14 @@ pip install -r requirements.txt
 ### 4. Run the development server
 
 ```powershell
-& "D:/Secure Chat/.venv/Scripts/python.exe" app.py
+python app.py
 ```
 
 The app listens on port `5000` by default.
 
 ### 5. Open the client
 
-> ⚠️ The WebCrypto API requires a **secure context**. Use `http://127.0.0.1:5000` (or `http://localhost:5000`) in your browser. Plain LAN IPs like `http://192.168.x.x` are considered insecure and WebCrypto will refuse to run.
+> ⚠️ The WebCrypto API requires a **secure context**. Use "http://localhost:5000" in your browser. Plain LAN IPs like `http://192.168.x.x` are considered insecure and WebCrypto will refuse to run.
 
 ## Usage
 
